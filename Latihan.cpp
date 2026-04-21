@@ -20,7 +20,7 @@ int main(){
     barang elektronik;
     elektronik.nama = "Powerbank";
     elektronik.jumlah = 1;
-    elektronik.tanggalProduksi = "elektronik";
+    elektronik.kategori = "elektronik"
     elektronik.tanggalProduksi = "2025-01-01";
     elektronik.PrintData();
 
@@ -29,7 +29,7 @@ int main(){
     barang nonElektronik;
     nonElektronik.nama = "muwani";
     nonElektronik.jumlah = 1;
-    nonElektronik.tanggalProduksi = "non elektronik";
+    nonElektronik.kategori = "non elektronik";
     nonElektronik.tanggalProduksi = "2025-03-03";
     nonElektronik.PrintData();
 
