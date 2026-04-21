@@ -13,3 +13,7 @@ class Mahasisswa{
             cout << "Nilai:" << nilai << endl;
         }
 };
+
+int main(){
+    
+}
