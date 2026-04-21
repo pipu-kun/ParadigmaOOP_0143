@@ -15,5 +15,8 @@ class Mahasisswa{
 };
 
 int main(){
-    
+    Mahasisswa mhs;
+    mhs.nim = 2022;
+    mhs.nama = "rusdi";
+    mhs.nilai = 90.5;
 }
