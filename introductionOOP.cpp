@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-class Mahasisswa{
+class Mahasiswa{
     public: 
         int nim;
         string nama;
@@ -15,8 +15,10 @@ class Mahasisswa{
 };
 
 int main(){
-    Mahasisswa mhs;
+    Mahasiswa mhs;
     mhs.nim = 2022;
     mhs.nama = "rusdi";
     mhs.nilai = 90.5;
+
+    mhs.PrintData();
 }
